@@ -5,9 +5,9 @@ orgaos do Portal casados com o SIORG: 214/218 (pessoas: 104481/105242)
   orgao sem casamento: 'Poder Executivo Federal' (melhor: 'Fundação de Previdência Complementar do Servidor Público Federal do Poder Executivo' 1.00/0.43)
 
 resultado por pessoa:
-  sigla                     2110  (2.0%)
-  cargo+nome               56497  (53.7%)
+  sigla                     2107  (2.0%)
+  cargo+nome               56474  (53.7%)
   so nome                    575  (0.5%)
-  so orgao                 45299  (43.0%)
+  so orgao                 45325  (43.1%)
   sem orgao                  761  (0.7%)
-  ligados a uma unidade do SIORG: 59182 (56.2%)
+  ligados a uma unidade do SIORG: 59156 (56.2%)
