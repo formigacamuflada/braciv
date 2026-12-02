@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-11-30T23:00+00:00",
+ "geradoEm": "2026-12-02T07:21+00:00",
  "vagas": {
   "190001619475": {
    "sq": "190001619447",
@@ -566,20 +566,6 @@
    "titular": "Fabion Gomes",
    "uf": "TO",
    "foto": "fotos/tse/270001643565.jpg"
-  },
-  "30001604018": {
-   "sq": "30001604019",
-   "nome": "Pedro Filé",
-   "partido2022": "PDT",
-   "partido": "PDT",
-   "partidoFonte": "eleição de 2022",
-   "legenda": "PDT",
-   "ordem": 1,
-   "votos": 5341,
-   "pulados": [],
-   "titular": "Delegado Inacio",
-   "uf": "AP",
-   "foto": "fotos/tse/30001604019.jpg"
   },
   "220001713754": {
    "sq": "220001713740",
