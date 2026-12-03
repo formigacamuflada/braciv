@@ -18280,5 +18280,16 @@
     "tipoOrgao": "Grupo de Trabalho",
     "nomePublicacao": null,
     "nomeResumido": null
+  },
+  {
+    "id": 539870,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/orgaos/539870",
+    "sigla": "CEXDATAS",
+    "nome": "Comissão Externa destinada a acompanhar e documentar os fatos relativos à tributação e aos impactos ambientais das operações de infraestrutura digital, compreendendo Data Centers e colocation, e dos serviços de computação em nuvem, reunindo subsídios para a adequação das Leis Complementares n.º 116/2003 e n.º 214/2025",
+    "apelido": "Tributação e Impactos Ambientais de Data Centers",
+    "codTipoOrgao": 5,
+    "tipoOrgao": "Comissão Externa",
+    "nomePublicacao": null,
+    "nomeResumido": null
   }
 ]
