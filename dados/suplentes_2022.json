@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-03T12:26+00:00",
+ "geradoEm": "2026-12-04T18:25+00:00",
  "vagas": {
   "190001619475": {
    "sq": "190001619447",
@@ -566,6 +566,20 @@
    "titular": "Fabion Gomes",
    "uf": "TO",
    "foto": "fotos/tse/270001643565.jpg"
+  },
+  "30001604018": {
+   "sq": "30001604017",
+   "nome": "Jorge Souza",
+   "partido2022": "PDT",
+   "partido": "PL",
+   "partidoFonte": "candidatura de 2026",
+   "legenda": "PDT",
+   "ordem": 1,
+   "votos": 4440,
+   "pulados": [],
+   "titular": "Delegado Inacio",
+   "uf": "AP",
+   "foto": "fotos/tse/30001604017.jpg"
   },
   "220001713754": {
    "sq": "220001713740",

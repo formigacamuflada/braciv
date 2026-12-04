@@ -1,10 +1,11 @@
-vagas a preencher (eleitos em 2022 que viraram prefeito/vice em 2024): 41
+vagas a preencher (eleitos em 2022 que viraram prefeito/vice em 2024): 42
 baixando consulta_cand_2022.zip ...
 candidatos 2022 (estadual/distrital): 17347
 baixando votacao_candidato_munzona_2022.zip ...
-candidatos com votos: 15790
+candidatos com votos: 16125
 baixando consulta_cand_2024.zip ...
 baixando consulta_cand_2026.zip ...
+  AP vaga de Delegado Inacio (PDT) -> Jorge Souza (PL, 4440 votos, 1o da fila)
   BA vaga de Eures Ribeiro (PSD) -> Jusmari Oliveira (PSD, 44640 votos, 1o da fila)
   BA vaga de Pablo Roberto (PSDB/CIDADANIA) -> Paulo Câmara (PL, 53680 votos, 1o da fila)
   CE vaga de Dr. Oscar Rodrigues (UNIÃO) -> Heitor Férrer (PSDB, 33915 votos, 1o da fila)
@@ -46,4 +47,4 @@ baixando consulta_cand_2026.zip ...
   SP vaga de Helinho Zanatta (PSC) -> Marcelo Aguiar (PL, 42898 votos, 1o da fila)
   SP vaga de Vinicius Camarinha (PSDB/CIDADANIA) -> Ortiz Junior (REPUBLICANOS, 66914 votos, 1o da fila)
   TO vaga de Fabion Gomes (PL) -> Dr. Danilo Alencar (MDB, 7937 votos, 1o da fila)
-vagas com suplente calculado: 41/41
+vagas com suplente calculado: 42/42
