@@ -1,5 +1,4 @@
-5/14 feeds responderam; 3304 noticias guardadas
-HTTP 200       Agência Senado https://www12.senado.leg.br/noticias/ultimas/RSS
+6/12 feeds responderam; 3353 noticias guardadas
 HTTP 200       INPI https://www.gov.br/inpi/pt-br/assuntos/noticias/RSS
 HTTP 404       ANATEL https://www.gov.br/anatel/pt-br/assuntos/noticias/RSS
 HTTP 404       ANPD https://www.gov.br/anpd/pt-br/assuntos/noticias/RSS
@@ -10,6 +9,5 @@ ok 10          Agência Brasil https://agenciabrasil.ebc.com.br/rss/economia/fee
 ok 10          Agência Brasil https://agenciabrasil.ebc.com.br/rss/justica/feed.xml
 ok 10          Agência Brasil https://agenciabrasil.ebc.com.br/rss/politica/feed.xml
 ok 10          Agência Brasil https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml
+ok 15          Agência Senado https://www12.senado.leg.br/noticias/rss
 ok 20          Agência Câmara https://www.camara.leg.br/noticias/rss/ultimas-noticias
-xml ilegivel: not well-formed (invalid token): line 63, column 27 Agência Senado https://www12.senado.leg.br/noticias/feed/todasnoticias/RSS
-xml ilegivel: not well-formed (invalid token): line 63, column 27 Agência Senado https://www12.senado.leg.br/noticias/rss
