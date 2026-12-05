@@ -188,7 +188,7 @@
    "cargo": "Ministro de Estado da Justiça e Segurança Pública",
    "pessoa": "Wellington César Lima e Silva",
    "codigoCargo": "MEST",
-   "orgaoSiorg": 235881,
+   "orgaoSiorg": null,
    "orgaoProcurado": "Ministério da Justiça e Segurança Pública"
   },
   {
@@ -283,5 +283,7 @@
    "orgaoProcurado": "Ministério do Turismo"
   }
  ],
- "semCasamento": []
+ "semCasamento": [
+  "Ministro de Estado da Justiça e Segurança Pública"
+ ]
 }
