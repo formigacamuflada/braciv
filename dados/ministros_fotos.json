@@ -4,6 +4,11 @@
   "fonte": "https://www.gov.br/casacivil/pt-br/composicao/ministra",
   "sigla": "CC-PR"
  },
+ "Guilherme Castro Boulos": {
+  "foto": "fotos/ministros/SG.jpg",
+  "fonte": "https://www.gov.br/secretariageral/pt-br",
+  "sigla": "SG"
+ },
  "José Nobre Guimarães": {
   "foto": "fotos/ministros/SRI_PR.jpg",
   "fonte": "https://www.gov.br/sri/pt-br/composicao/ministra-1",
@@ -13,6 +18,11 @@
   "foto": "fotos/ministros/GSI_PR.jpg",
   "fonte": "https://www.gov.br/gsi/pt-br/composicao/gabinete/ministro",
   "sigla": "GSI/PR"
+ },
+ "Vinícius Marques de Carvalho": {
+  "foto": "fotos/ministros/CGU.jpg",
+  "fonte": "https://www.gov.br/cgu/pt-br/composicao/ministro",
+  "sigla": "CGU"
  },
  "Antonio Vladimir Moura Lima": {
   "foto": "fotos/ministros/MCID.jpg",
@@ -24,20 +34,10 @@
   "fonte": "https://www.gov.br/mcti/pt-br/acesso-a-informacao/institucional/quem-e-quem",
   "sigla": "MCTI"
  },
- "Frederico de Siqueira Filho": {
-  "foto": "fotos/ministros/MCOM.jpg",
-  "fonte": "https://www.gov.br/mcom/pt-br/acesso-a-informacao/institucional/quem-e-quem",
-  "sigla": "MCOM"
- },
  "José Mucio Monteiro Filho": {
   "foto": "fotos/ministros/MD.jpg",
   "fonte": "https://www.gov.br/defesa/pt-br/composicao/quem-e-quem",
   "sigla": "MD"
- },
- "Fernanda Machiaveli Morão de Oliveira": {
-  "foto": "fotos/ministros/MDA.jpg",
-  "fonte": "https://www.gov.br/mda/pt-br/noticias/2026/11/ministra-fernanda-machiaveli-recebe-titulo-de-doutora-honoris-causa-da-ufrpe-1",
-  "sigla": "MDA"
  },
  "José Wellington Barroso de Araujo Dias": {
   "foto": "fotos/ministros/MDS.jpg",
@@ -48,6 +48,11 @@
   "foto": "fotos/ministros/MDIC.jpg",
   "fonte": "https://www.gov.br/mdic/pt-br/composicao/quem-e-quem",
   "sigla": "MDIC"
+ },
+ "Leonardo Osvaldo Barchini Rosa": {
+  "foto": "fotos/ministros/MEC.jpg",
+  "fonte": "https://www.gov.br/mec/pt-br/composicao/gabinete-do-ministro/leonardo-osvaldo-barchini-rosa",
+  "sigla": "MEC"
  },
  "Dario Carnevalli Durigan": {
   "foto": "fotos/ministros/MF.jpg",
@@ -64,25 +69,10 @@
   "fonte": "https://www.gov.br/mdr/pt-br/composicao/ministro-e-secretarios",
   "sigla": "MIDR"
  },
- "Wellington César Lima e Silva": {
-  "foto": "fotos/ministros/MJSP.jpg",
-  "fonte": "https://www.gov.br/mj/pt-br/acesso-a-informacao/institucional/galeria-de-ministros-da-justica?b_start:int=135",
-  "sigla": "MJSP"
- },
  "Alexandre Silveira de Oliveira": {
   "foto": "fotos/ministros/MME.jpg",
   "fonte": "https://www.gov.br/mme/pt-br/composicao/quem-e-quem",
   "sigla": "MME"
- },
- "Márcia Helena Carvalho Lopes": {
-  "foto": "fotos/ministros/MMULHERES.jpg",
-  "fonte": "https://www.gov.br/mulheres/pt-br",
-  "sigla": "MMULHERES"
- },
- "Rivetla Edipo Araujo Cruz": {
-  "foto": "fotos/ministros/MPA.jpg",
-  "fonte": "https://www.gov.br/mpa/pt-br",
-  "sigla": "MPA"
  },
  "Tomé Monteiro da Franca": {
   "foto": "fotos/ministros/MPOR.jpg",
