@@ -18313,5 +18313,16 @@
     "tipoOrgao": "Comissão Externa",
     "nomePublicacao": null,
     "nomeResumido": null
+  },
+  {
+    "id": 539871,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/orgaos/539871",
+    "sigla": "REP-1226",
+    "nome": "Comissão Representativa do Congresso Nacional prevista no § 4º do art. 58 da Constituição Federal (período de 23 de dezembro de 2026 a 31 de janeiro de 2027)",
+    "apelido": "Comissão Representativa do Congresso Nacional",
+    "codTipoOrgao": 8,
+    "tipoOrgao": "Comissão Representativa do CN",
+    "nomePublicacao": null,
+    "nomeResumido": null
   }
 ]
