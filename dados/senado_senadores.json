@@ -1669,6 +1669,74 @@
   },
   {
     "IdentificacaoParlamentar": {
+      "CodigoParlamentar": "5976",
+      "CodigoPublicoNaLegAtual": "826",
+      "NomeParlamentar": "Eduardo Girão",
+      "NomeCompletoParlamentar": "Luis Eduardo Grangeiro Girão",
+      "SexoParlamentar": "Masculino",
+      "FormaTratamento": "Senador ",
+      "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5976.jpg",
+      "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5976",
+      "UrlPaginaParticular": "https://www.eduardogirao.com.br/home",
+      "EmailParlamentar": "sen.eduardogirao@senado.leg.br",
+      "SiglaPartidoParlamentar": "NOVO",
+      "UfParlamentar": "CE",
+      "Bloco": {
+        "CodigoBloco": "357",
+        "NomeBloco": "Bloco Parlamentar Vanguarda",
+        "NomeApelido": "BLVANG",
+        "DataCriacao": "2025-02-03"
+      },
+      "MembroMesa": "Não",
+      "MembroLideranca": "Sim"
+    },
+    "Mandato": {
+      "CodigoMandato": "557",
+      "UfParlamentar": "CE",
+      "PrimeiraLegislaturaDoMandato": {
+        "NumeroLegislatura": "56",
+        "DataInicio": "2019-02-01",
+        "DataFim": "2023-01-31"
+      },
+      "SegundaLegislaturaDoMandato": {
+        "NumeroLegislatura": "57",
+        "DataInicio": "2023-02-01",
+        "DataFim": "2027-01-31"
+      },
+      "DescricaoParticipacao": "Titular",
+      "Suplentes": {
+        "Suplente": [
+          {
+            "DescricaoParticipacao": "1º Suplente",
+            "CodigoParlamentar": "5974",
+            "NomeParlamentar": "Sargento Reginauro"
+          },
+          {
+            "DescricaoParticipacao": "2º Suplente",
+            "CodigoParlamentar": "5975",
+            "NomeParlamentar": "Dr. Guimarães"
+          }
+        ]
+      },
+      "Exercicios": {
+        "Exercicio": [
+          {
+            "CodigoExercicio": "3115",
+            "DataInicio": "2026-12-09"
+          },
+          {
+            "CodigoExercicio": "2920",
+            "DataInicio": "2019-02-01",
+            "DataFim": "2026-08-09",
+            "SiglaCausaAfastamento": "LCS",
+            "DescricaoCausaAfastamento": "Licença com convocação de suplente (sup 120 dias)"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "IdentificacaoParlamentar": {
       "CodigoParlamentar": "3777",
       "CodigoPublicoNaLegAtual": "872",
       "NomeParlamentar": "Eduardo Gomes",
@@ -3146,7 +3214,7 @@
         "DataCriacao": "2025-02-03"
       },
       "MembroMesa": "Não",
-      "MembroLideranca": "Não"
+      "MembroLideranca": "Sim"
     },
     "Mandato": {
       "CodigoMandato": "613",
@@ -5209,84 +5277,6 @@
             "DataFim": "2025-12-09",
             "SiglaCausaAfastamento": "LCS",
             "DescricaoCausaAfastamento": "Licença com convocação de suplente (sup 120 dias)"
-          }
-        ]
-      }
-    }
-  },
-  {
-    "IdentificacaoParlamentar": {
-      "CodigoParlamentar": "5974",
-      "CodigoPublicoNaLegAtual": "809",
-      "NomeParlamentar": "Sargento Reginauro",
-      "NomeCompletoParlamentar": "Reginauro Sousa Nascimento",
-      "SexoParlamentar": "Masculino",
-      "FormaTratamento": "Senador ",
-      "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5974.jpg",
-      "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5974",
-      "Telefones": {
-        "Telefone": [
-          {
-            "NumeroTelefone": "33036677",
-            "OrdemPublicacao": "1",
-            "IndicadorFax": "Não"
-          },
-          {
-            "NumeroTelefone": "33036678",
-            "OrdemPublicacao": "2",
-            "IndicadorFax": "Não"
-          },
-          {
-            "NumeroTelefone": "33036679",
-            "OrdemPublicacao": "3",
-            "IndicadorFax": "Não"
-          }
-        ]
-      },
-      "SiglaPartidoParlamentar": "PSDB",
-      "UfParlamentar": "CE",
-      "Bloco": {
-        "CodigoBloco": "358",
-        "NomeBloco": "Bloco Parlamentar Democracia",
-        "NomeApelido": "BLDEM",
-        "DataCriacao": "2025-02-18"
-      },
-      "MembroMesa": "Não",
-      "MembroLideranca": "Não"
-    },
-    "Mandato": {
-      "CodigoMandato": "557",
-      "UfParlamentar": "CE",
-      "PrimeiraLegislaturaDoMandato": {
-        "NumeroLegislatura": "56",
-        "DataInicio": "2019-02-01",
-        "DataFim": "2023-01-31"
-      },
-      "SegundaLegislaturaDoMandato": {
-        "NumeroLegislatura": "57",
-        "DataInicio": "2023-02-01",
-        "DataFim": "2027-01-31"
-      },
-      "DescricaoParticipacao": "1º Suplente",
-      "Titular": {
-        "DescricaoParticipacao": "Titular",
-        "CodigoParlamentar": "5976",
-        "NomeParlamentar": "Eduardo Girão"
-      },
-      "Suplentes": {
-        "Suplente": [
-          {
-            "DescricaoParticipacao": "2º Suplente",
-            "CodigoParlamentar": "5975",
-            "NomeParlamentar": "Dr. Guimarães"
-          }
-        ]
-      },
-      "Exercicios": {
-        "Exercicio": [
-          {
-            "CodigoExercicio": "3108",
-            "DataInicio": "2026-08-11"
           }
         ]
       }
