@@ -1,11 +1,11 @@
 baixando lista de candidatos de 2026 ...
-arquivo gerado pelo TSE em: 13/12/2026 19:30:24
+arquivo gerado pelo TSE em: 14/12/2026 16:30:36
   Deputado Distrital   eleito        24
   Deputado Estadual    eleito        1011
   Deputado Federal     eleito        505
-  Governador           eleito        27
+  Governador           eleito        26
   Presidente           eleito        1
-  Senador              eleito        54
-  Vice-governador      eleito        27
+  Senador              eleito        52
+  Vice-governador      eleito        26
   Vice-presidente      eleito        1
-com foto: 1650/1650
+com foto: 1646/1646
