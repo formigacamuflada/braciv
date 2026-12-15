@@ -6,7 +6,7 @@
  },
  "Guilherme Castro Boulos": {
   "foto": "fotos/ministros/SG.jpg",
-  "fonte": "https://www.gov.br/secretariageral/pt-br",
+  "fonte": "https://www.gov.br/secretariageral/pt-br/noticias/2026/dezembro/futebol-na-participacao-social-ministro-guilherme-boulos-lanca-grupo-de-trabalho-voltado-a-torcidas-organizadas",
   "sigla": "SG"
  },
  "José Nobre Guimarães": {
@@ -34,11 +34,6 @@
   "fonte": "https://www.gov.br/mcti/pt-br/acesso-a-informacao/institucional/quem-e-quem",
   "sigla": "MCTI"
  },
- "José Mucio Monteiro Filho": {
-  "foto": "fotos/ministros/MD.jpg",
-  "fonte": "https://www.gov.br/defesa/pt-br/composicao/quem-e-quem",
-  "sigla": "MD"
- },
  "José Wellington Barroso de Araujo Dias": {
   "foto": "fotos/ministros/MDS.jpg",
   "fonte": "https://www.gov.br/mds/pt-br/composicao/quem-e-quem",
@@ -49,10 +44,10 @@
   "fonte": "https://www.gov.br/mdic/pt-br/composicao/quem-e-quem",
   "sigla": "MDIC"
  },
- "Leonardo Osvaldo Barchini Rosa": {
-  "foto": "fotos/ministros/MEC.jpg",
-  "fonte": "https://www.gov.br/mec/pt-br/composicao/gabinete-do-ministro/leonardo-osvaldo-barchini-rosa",
-  "sigla": "MEC"
+ "Janine Mello dos Santos": {
+  "foto": "fotos/ministros/MDHC.jpg",
+  "fonte": "https://www.gov.br/mdh/pt-br",
+  "sigla": "MDHC"
  },
  "Dario Carnevalli Durigan": {
   "foto": "fotos/ministros/MF.jpg",
