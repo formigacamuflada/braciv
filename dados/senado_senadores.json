@@ -2270,6 +2270,65 @@
   },
   {
     "IdentificacaoParlamentar": {
+      "CodigoParlamentar": "5900",
+      "CodigoPublicoNaLegAtual": "936",
+      "NomeParlamentar": "Gil Paraibano",
+      "NomeCompletoParlamentar": "Gil Marques de Medeiros",
+      "SexoParlamentar": "Masculino",
+      "FormaTratamento": "Senador ",
+      "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5900.jpg",
+      "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5900",
+      "SiglaPartidoParlamentar": "PP",
+      "UfParlamentar": "PI",
+      "Bloco": {
+        "CodigoBloco": "346",
+        "NomeBloco": "Bloco Parlamentar Aliança",
+        "NomeApelido": "BLALIANÇA",
+        "DataCriacao": "2023-03-20"
+      },
+      "MembroMesa": "Não",
+      "MembroLideranca": "Não"
+    },
+    "Mandato": {
+      "CodigoMandato": "524",
+      "UfParlamentar": "PI",
+      "PrimeiraLegislaturaDoMandato": {
+        "NumeroLegislatura": "56",
+        "DataInicio": "2019-02-01",
+        "DataFim": "2023-01-31"
+      },
+      "SegundaLegislaturaDoMandato": {
+        "NumeroLegislatura": "57",
+        "DataInicio": "2023-02-01",
+        "DataFim": "2027-01-31"
+      },
+      "DescricaoParticipacao": "2º Suplente",
+      "Titular": {
+        "DescricaoParticipacao": "Titular",
+        "CodigoParlamentar": "739",
+        "NomeParlamentar": "Ciro Nogueira"
+      },
+      "Suplentes": {
+        "Suplente": [
+          {
+            "DescricaoParticipacao": "1º Suplente",
+            "CodigoParlamentar": "5898",
+            "NomeParlamentar": "Eliane Nogueira"
+          }
+        ]
+      },
+      "Exercicios": {
+        "Exercicio": [
+          {
+            "CodigoExercicio": "3116",
+            "DataInicio": "2026-12-15"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "IdentificacaoParlamentar": {
       "CodigoParlamentar": "6008",
       "CodigoPublicoNaLegAtual": "935",
       "NomeParlamentar": "Giordano",

@@ -17039,17 +17039,6 @@
     "nomeResumido": "Comissão Geral"
   },
   {
-    "id": 538908,
-    "uri": "https://dadosabertos.camara.leg.br/api/v2/orgaos/538908",
-    "sigla": "COETICA25",
-    "nome": "Conselho de Ética e Decoro Parlamentar da Câmara dos Deputados",
-    "apelido": "Conselho de Ética e Decoro Parlamentar",
-    "codTipoOrgao": 11,
-    "tipoOrgao": "Conselho",
-    "nomePublicacao": null,
-    "nomeResumido": null
-  },
-  {
     "id": 539056,
     "uri": "https://dadosabertos.camara.leg.br/api/v2/orgaos/539056",
     "sigla": "TESTECOM",
