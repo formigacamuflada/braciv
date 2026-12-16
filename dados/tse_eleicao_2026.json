@@ -1,6 +1,6 @@
 {
- "geradoTse": "16/12/2026 05:30:19",
- "coletadoEm": "2026-12-16T08:41+00:00",
+ "geradoTse": "16/12/2026 12:31:49",
+ "coletadoEm": "2026-12-16T19:30+00:00",
  "fonte": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2026.zip",
  "candidatos": [
   {
@@ -18929,7 +18929,7 @@
    "nomeCompleto": "Linda Brasil Azevedo Santos",
    "partido": "PSOL",
    "numero": "50180",
-   "foto": null
+   "foto": "fotos/tse2026/260002547426.jpg"
   },
   {
    "sq": "260002547487",
