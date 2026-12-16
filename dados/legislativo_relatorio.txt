@@ -1,5 +1,5 @@
 Mesa do Congresso: 7 cargos
-lideranças (SF, CD e CN): 293 registros, 48 líderes
+lideranças (SF, CD e CN): 294 registros, 48 líderes
 comissões permanentes do Senado e do Congresso: 21
 comissões permanentes da Câmara: 30
 tipos de colegiado no Senado: ['Comissão Parlamentar de Inquérito', 'Comissão Permanente', 'Comissão Temporária Externa', 'Comissão Temporária Interna', 'Comissão de Medida Provisória', 'Comitê da CMO', 'Conselho', 'Frente Parlamentar', 'Grupo Parlamentar', 'Mesa', 'Plenário', 'Relatores Setoriais do PLOA', 'Subcomissão Permanente', 'Subcomissão Temporária', 'Órgão', 'Órgãos de Representação Internacional']

@@ -2278,6 +2278,25 @@
       "FormaTratamento": "Senador ",
       "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5900.jpg",
       "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5900",
+      "Telefones": {
+        "Telefone": [
+          {
+            "NumeroTelefone": "33036187",
+            "OrdemPublicacao": "1",
+            "IndicadorFax": "Não"
+          },
+          {
+            "NumeroTelefone": "33036188",
+            "OrdemPublicacao": "2",
+            "IndicadorFax": "Não"
+          },
+          {
+            "NumeroTelefone": "33036183",
+            "OrdemPublicacao": "3",
+            "IndicadorFax": "Não"
+          }
+        ]
+      },
       "SiglaPartidoParlamentar": "PP",
       "UfParlamentar": "PI",
       "Bloco": {
