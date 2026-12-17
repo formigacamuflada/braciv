@@ -1,11 +1,11 @@
-6/10 feeds responderam; 4011 noticias guardadas
+2/10 feeds responderam; 4021 noticias guardadas
 HTTP 200       INPI https://www.gov.br/inpi/pt-br/assuntos/noticias/RSS
 HTTP 404       ANPD https://www.gov.br/anpd/pt-br/assuntos/noticias/RSS
 HTTP 404       CNEN https://gov.br/cnen/pt-br/assuntos/noticias/RSS
-HTTP 404       Portal gov.br https://www.gov.br/pt-br/assuntos/noticias/RSS
-ok 10          Agência Brasil https://agenciabrasil.ebc.com.br/rss/economia/feed.xml
-ok 10          Agência Brasil https://agenciabrasil.ebc.com.br/rss/justica/feed.xml
-ok 10          Agência Brasil https://agenciabrasil.ebc.com.br/rss/politica/feed.xml
+erro ConnectTimeout Agência Câmara https://www.camara.leg.br/noticias/rss/ultimas-noticias
+erro ReadTimeout Agência Brasil https://agenciabrasil.ebc.com.br/rss/economia/feed.xml
+erro ReadTimeout Agência Brasil https://agenciabrasil.ebc.com.br/rss/justica/feed.xml
+erro ReadTimeout Agência Brasil https://agenciabrasil.ebc.com.br/rss/politica/feed.xml
+erro ReadTimeout Portal gov.br https://www.gov.br/pt-br/assuntos/noticias/RSS
 ok 10          Agência Brasil https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml
 ok 15          Agência Senado https://www12.senado.leg.br/noticias/rss
-ok 20          Agência Câmara https://www.camara.leg.br/noticias/rss/ultimas-noticias
