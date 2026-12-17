@@ -18313,5 +18313,16 @@
     "tipoOrgao": "Comissão Representativa do CN",
     "nomePublicacao": null,
     "nomeResumido": null
+  },
+  {
+    "id": 539872,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/orgaos/539872",
+    "sigla": "BACRISTA",
+    "nome": "Bancada Cristã da Câmara dos Deputados, criada pela Resolução nº XX, de 2026, que acrescentou os arts. 13-C e 13-D ao Capítulo VI do Título I do Regimento Interno da Câmara dos Deputados",
+    "apelido": "Bancada Cristã da Câmara dos Deputados",
+    "codTipoOrgao": 15,
+    "tipoOrgao": "COORDENADORIA DA MULHER",
+    "nomePublicacao": null,
+    "nomeResumido": null
   }
 ]
