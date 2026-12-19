@@ -1,1 +1,1 @@
-ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+ConnectionError: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /planalto/pt-br/conheca-a-presidencia/ministros-e-ministras (Caused by NewConnectionError("HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
