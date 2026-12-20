@@ -1,8 +1,11 @@
-mesa_cn: FALHOU (ConnectTimeout: HTTPSConnectionPool(host='legis.senado.leg.br', port=443): Max retries exceeded with url: /dadosabertos/composicao/mesaCN.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='legis.senado.leg.br', port=443) at 0x7fceaea37dd0>, 'Connection to legis.senado.leg.br timed out. (connect timeout=120)')))
-liderancas: FALHOU (ConnectTimeout: HTTPSConnectionPool(host='legis.senado.leg.br', port=443): Max retries exceeded with url: /dadosabertos/composicao/lideranca.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='legis.senado.leg.br', port=443) at 0x7fceaeae0470>, 'Connection to legis.senado.leg.br timed out. (connect timeout=120)')))
-comissoes_sf: FALHOU (ConnectTimeout: HTTPSConnectionPool(host='legis.senado.leg.br', port=443): Max retries exceeded with url: /dadosabertos/comissao/lista/colegiados.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='legis.senado.leg.br', port=443) at 0x7fceaea96960>, 'Connection to legis.senado.leg.br timed out. (connect timeout=120)')))
-comissoes_cd: FALHOU (ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.camara.leg.br', port=443): Max retries exceeded with url: /api/v2/orgaos?codTipoOrgao=2&itens=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='dadosabertos.camara.leg.br', port=443) at 0x7fceaff51910>, 'Connection to dadosabertos.camara.leg.br timed out. (connect timeout=120)')))
-cpis_sf: FALHOU (ConnectTimeout: HTTPSConnectionPool(host='legis.senado.leg.br', port=443): Max retries exceeded with url: /dadosabertos/comissao/lista/colegiados.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='legis.senado.leg.br', port=443) at 0x7fceaeae1160>, 'Connection to legis.senado.leg.br timed out. (connect timeout=120)')))
-cpis_cd: FALHOU (ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.camara.leg.br', port=443): Max retries exceeded with url: /api/v2/referencias/orgaos/codTipoOrgao (Caused by ConnectTimeoutError(<HTTPSConnection(host='dadosabertos.camara.leg.br', port=443) at 0x7fceaea97380>, 'Connection to dadosabertos.camara.leg.br timed out. (connect timeout=120)')))
-senado_adm: FALHOU (ConnectTimeout: HTTPSConnectionPool(host='adm.senado.gov.br', port=443): Max retries exceeded with url: /adm-dadosabertos/api/v1/gestao/diretores-e-coordenadores (Caused by ConnectTimeoutError(<HTTPSConnection(host='adm.senado.gov.br', port=443) at 0x7fceaeae1970>, 'Connection to adm.senado.gov.br timed out. (connect timeout=120)')))
-camara_funcionarios: FALHOU (ConnectTimeout: HTTPSConnectionPool(host='dadosabertos.camara.leg.br', port=443): Max retries exceeded with url: /arquivos/funcionarios/json/funcionarios.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='dadosabertos.camara.leg.br', port=443) at 0x7fceaea97fe0>, 'Connection to dadosabertos.camara.leg.br timed out. (connect timeout=300)')))
+Mesa do Congresso: 7 cargos
+lideranças (SF, CD e CN): 293 registros, 49 líderes
+comissões permanentes do Senado e do Congresso: 21
+comissões permanentes da Câmara: 30
+tipos de colegiado no Senado: ['Comissão Parlamentar de Inquérito', 'Comissão Permanente', 'Comissão Temporária Externa', 'Comissão Temporária Interna', 'Comissão de Medida Provisória', 'Comitê da CMO', 'Conselho', 'Frente Parlamentar', 'Grupo Parlamentar', 'Mesa', 'Plenário', 'Relatores Setoriais do PLOA', 'Subcomissão Permanente', 'Subcomissão Temporária', 'Órgão', 'Órgãos de Representação Internacional']
+CPIs do Senado e CPMIs do Congresso em funcionamento: 2 ['CPIPED', 'CPIVD']
+Câmara: tipo de órgão CPI = 4
+CPIs da Câmara em funcionamento: 0 []
+Senado, estrutura administrativa: 233 setores com titular
+Senado, servidores ativos: 6701 (5647 com função)
+Câmara, funcionários: 14663 (3419 com função)
