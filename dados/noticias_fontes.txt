@@ -1,4 +1,4 @@
-4/14 feeds responderam; 4291 noticias guardadas
+4/14 feeds responderam; 4305 noticias guardadas
 erro ConnectTimeout Agência Câmara https://www.camara.leg.br/noticias/rss/ultimas-noticias
 erro ConnectTimeout Agência Senado https://www12.senado.leg.br/noticias/feed/todasnoticias/RSS
 erro ConnectTimeout Agência Senado https://www12.senado.leg.br/noticias/rss
