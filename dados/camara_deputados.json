@@ -2321,6 +2321,17 @@
     "email": "dep.gervasiomaia@camara.leg.br"
   },
   {
+    "id": 74383,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74383",
+    "nome": "Giacobo",
+    "siglaPartido": "PSD",
+    "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36834",
+    "siglaUf": "PR",
+    "idLegislatura": 57,
+    "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/74383.jpg",
+    "email": "dep.giacobo@camara.leg.br"
+  },
+  {
     "id": 204491,
     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204491",
     "nome": "Gilberto Abramo",
@@ -2660,17 +2671,6 @@
     "idLegislatura": 57,
     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204436.jpg",
     "email": "dep.isnaldobulhoesjr@camara.leg.br"
-  },
-  {
-    "id": 225846,
-    "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/225846",
-    "nome": "Itamar Paim",
-    "siglaPartido": "PL",
-    "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-    "siglaUf": "PR",
-    "idLegislatura": 57,
-    "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/225846.jpg",
-    "email": "dep.itamarpaim@camara.leg.br"
   },
   {
     "id": 220696,
@@ -4238,8 +4238,8 @@
     "id": 204553,
     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204553",
     "nome": "Pastor Sargento Isidório",
-    "siglaPartido": "AVANTE",
-    "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36898",
+    "siglaPartido": "PODE",
+    "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36896",
     "siglaUf": "BA",
     "idLegislatura": 57,
     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204553.jpg",
