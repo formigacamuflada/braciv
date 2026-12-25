@@ -7,8 +7,8 @@ orgaos do Portal casados com o SIORG: 213/218 (pessoas: 104306/105651)
 
 resultado por pessoa:
   sigla                     1724  (1.6%)
-  cargo+nome               57412  (54.3%)
+  cargo+nome               57413  (54.3%)
   so nome                    246  (0.2%)
-  so orgao                 44924  (42.5%)
+  so orgao                 44923  (42.5%)
   sem orgao                 1345  (1.3%)
-  ligados a uma unidade do SIORG: 59382 (56.2%)
+  ligados a uma unidade do SIORG: 59383 (56.2%)
