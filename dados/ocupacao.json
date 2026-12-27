@@ -29441,7 +29441,7 @@
 {"idPortal": "443272", "orgaoSiorg": 91842, "unidadeSiorg": 76283, "metodo": "cargo+nome", "semelhanca": 1.0},
 {"idPortal": "2333560", "orgaoSiorg": 91842, "unidadeSiorg": 504970, "metodo": "cargo+nome", "semelhanca": 1.0},
 {"idPortal": "209099", "orgaoSiorg": 91842, "unidadeSiorg": 302907, "metodo": "cargo+nome", "semelhanca": 1.0},
-{"idPortal": "3160294", "orgaoSiorg": 91842, "unidadeSiorg": 302848, "metodo": "cargo+nome", "semelhanca": 1.0},
+{"idPortal": "3160294", "orgaoSiorg": 91842, "unidadeSiorg": null, "metodo": null, "semelhanca": null},
 {"idPortal": "1922477", "orgaoSiorg": 91842, "unidadeSiorg": 96054, "metodo": "cargo+nome", "semelhanca": 1.0},
 {"idPortal": "20909", "orgaoSiorg": 91842, "unidadeSiorg": 76266, "metodo": "cargo+nome", "semelhanca": 1.0},
 {"idPortal": "2113402", "orgaoSiorg": 91842, "unidadeSiorg": 96056, "metodo": "cargo+nome", "semelhanca": 1.0},
