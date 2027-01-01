@@ -1531,6 +1531,73 @@
   },
   {
     "IdentificacaoParlamentar": {
+      "CodigoParlamentar": "6021",
+      "CodigoPublicoNaLegAtual": "924",
+      "NomeParlamentar": "Dr. Samuel Araújo",
+      "NomeCompletoParlamentar": "Samuel Pereira de Araujo",
+      "SexoParlamentar": "Masculino",
+      "FormaTratamento": "Senador ",
+      "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6021.jpg",
+      "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6021",
+      "EmailParlamentar": "sen.drsamuelaraujo@senado.leg.br",
+      "SiglaPartidoParlamentar": "PSD",
+      "UfParlamentar": "RO",
+      "Bloco": {
+        "CodigoBloco": "335",
+        "NomeBloco": "Bloco Parlamentar da Resistência Democrática",
+        "NomeApelido": "BLPRD",
+        "DataCriacao": "2023-02-01"
+      },
+      "MembroMesa": "Não",
+      "MembroLideranca": "Não"
+    },
+    "Mandato": {
+      "CodigoMandato": "576",
+      "UfParlamentar": "RO",
+      "PrimeiraLegislaturaDoMandato": {
+        "NumeroLegislatura": "56",
+        "DataInicio": "2019-02-01",
+        "DataFim": "2023-01-31"
+      },
+      "SegundaLegislaturaDoMandato": {
+        "NumeroLegislatura": "57",
+        "DataInicio": "2023-02-01",
+        "DataFim": "2027-01-31"
+      },
+      "DescricaoParticipacao": "1º Suplente",
+      "Titular": {
+        "DescricaoParticipacao": "Titular",
+        "CodigoParlamentar": "5422",
+        "NomeParlamentar": "Marcos Rogério"
+      },
+      "Suplentes": {
+        "Suplente": [
+          {
+            "DescricaoParticipacao": "2º Suplente",
+            "CodigoParlamentar": "6022",
+            "NomeParlamentar": "Pastor Severino"
+          }
+        ]
+      },
+      "Exercicios": {
+        "Exercicio": [
+          {
+            "CodigoExercicio": "3118",
+            "DataInicio": "2027-01-01"
+          },
+          {
+            "CodigoExercicio": "3001",
+            "DataInicio": "2022-12-15",
+            "DataFim": "2023-06-11",
+            "SiglaCausaAfastamento": "RET",
+            "DescricaoCausaAfastamento": "Retorno do titular"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "IdentificacaoParlamentar": {
       "CodigoParlamentar": "5906",
       "CodigoPublicoNaLegAtual": "907",
       "NomeParlamentar": "Dra. Eudócia",
@@ -3968,82 +4035,6 @@
             "CodigoExercicio": "2924",
             "DataInicio": "2019-02-01",
             "DataFim": "2022-05-31",
-            "SiglaCausaAfastamento": "LCS",
-            "DescricaoCausaAfastamento": "Licença com convocação de suplente (sup 120 dias)"
-          }
-        ]
-      }
-    }
-  },
-  {
-    "IdentificacaoParlamentar": {
-      "CodigoParlamentar": "5422",
-      "CodigoPublicoNaLegAtual": "868",
-      "NomeParlamentar": "Marcos Rogério",
-      "NomeCompletoParlamentar": "Marcos Rogério da Silva Brito",
-      "SexoParlamentar": "Masculino",
-      "FormaTratamento": "Senador ",
-      "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5422.jpg",
-      "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5422",
-      "EmailParlamentar": "sen.marcosrogerio@senado.leg.br",
-      "Telefones": {
-        "Telefone": [
-          {
-            "NumeroTelefone": "33036148",
-            "OrdemPublicacao": "1",
-            "IndicadorFax": "Não"
-          }
-        ]
-      },
-      "SiglaPartidoParlamentar": "PL",
-      "UfParlamentar": "RO",
-      "Bloco": {
-        "CodigoBloco": "357",
-        "NomeBloco": "Bloco Parlamentar Vanguarda",
-        "NomeApelido": "BLVANG",
-        "DataCriacao": "2025-02-03"
-      },
-      "MembroMesa": "Não",
-      "MembroLideranca": "Sim"
-    },
-    "Mandato": {
-      "CodigoMandato": "576",
-      "UfParlamentar": "RO",
-      "PrimeiraLegislaturaDoMandato": {
-        "NumeroLegislatura": "56",
-        "DataInicio": "2019-02-01",
-        "DataFim": "2023-01-31"
-      },
-      "SegundaLegislaturaDoMandato": {
-        "NumeroLegislatura": "57",
-        "DataInicio": "2023-02-01",
-        "DataFim": "2027-01-31"
-      },
-      "DescricaoParticipacao": "Titular",
-      "Suplentes": {
-        "Suplente": [
-          {
-            "DescricaoParticipacao": "1º Suplente",
-            "CodigoParlamentar": "6021",
-            "NomeParlamentar": "Dr. Samuel Araújo"
-          },
-          {
-            "DescricaoParticipacao": "2º Suplente",
-            "CodigoParlamentar": "6022",
-            "NomeParlamentar": "Pastor Severino"
-          }
-        ]
-      },
-      "Exercicios": {
-        "Exercicio": [
-          {
-            "CodigoExercicio": "3042",
-            "DataInicio": "2023-06-12"
-          },
-          {
-            "CodigoExercicio": "2926",
-            "DataInicio": "2019-02-01",
-            "DataFim": "2022-12-14",
             "SiglaCausaAfastamento": "LCS",
             "DescricaoCausaAfastamento": "Licença com convocação de suplente (sup 120 dias)"
           }
