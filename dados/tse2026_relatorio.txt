@@ -1,5 +1,5 @@
 baixando lista de candidatos de 2026 ...
-arquivo gerado pelo TSE em: 01/01/2027 19:30:48
+arquivo gerado pelo TSE em: 02/01/2027 12:30:28
   Deputado Distrital   eleito        24
   Deputado Estadual    eleito        1035
   Deputado Federal     eleito        513
